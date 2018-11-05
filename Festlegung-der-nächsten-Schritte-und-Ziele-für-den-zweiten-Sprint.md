@@ -1,0 +1,10 @@
+1. MVP definieren: Fokus festlegen
+2. Personas für die Rolle des Moderatoren entwickeln 
+Der Fokus bei der Weiterentwicklung des Dashboards richtet sich auf die Ansicht des Dashboards für den Moderatoren / Redakteur. Im relevanten Nutzerkreis der Anwendung, sprich den Verlagen, arbeiten derzeit nur in Ausnahmefällen Data Scientists. Die Rolle des Data Scientist wird daher auf Weiteres außer Acht gelassen.
+3. Anpassung des Konzepts und des Prototypen an die Anforderungen der Moderatoren 
+ Mithilfe der erstellten Personas werden im Anschluss die Anforderungen an das Dashboard konkretisiert. Das Dashboard soll als Reporting Tool dienen. Eine wochenweise Auswertung der importierten Kommentare, welche Themen die Community besonders bewegt haben, wird  generiert. Es gilt herauszufinden, welche Grafiken, in welcher Reihenfolge relevant sind. Der aktuelle Prototyp wird dahnigehend angepasst. 
+4. Data Cleaning / Data Reading: Festlegen der Datenstrukturen der Data Sets (CSV-Format, UTF-8, Komma als Separator, erste Spalte ID, zweite Spalte Content, dritte Spalte Classifier, alle Spalten danach sind optional, z. B. annotierte Labels) 
+5. Wiederverwendbarkeit: Modularer Aufbau der Anwendung
+6. APIs, REST-Schnittstellen: Anforderungen an APIs definieren, Endpoints zur Verfügung stellen, die es ermöglichen, Daten z. B. geplottete Grafiken, mit JSON  zu übertragen.
+7. Infrastructure: Die Anwendung soll in Docker Containern laufen.  Für Backend und Frontend werden verschiedene Container aufgesetzt. Die Idee ist, dass das Frontend bei den Kunden lokal vorliegt und Backend, DB und das Model remote laufen. Das Model für den Classifier wird von Dominik in einem Docker Container zur Verfügung gestellt. (Optional: Anbindung von tasty. Tasty liegt auf github, kann also ebenfalls als eine Microservice Komponente angebunden werden. Das Komponentendiagramm wird dementsprechend angepasst. Zugriff zum Beuth Cluster ermöglicht es die Komponenten dort laufen zu lassen.
+8. Tests? 
